@@ -1,0 +1,6 @@
+{
+  "name": "ReCode AI",
+  "description": "Universal reverse engineering workspace for static inspection, safe archive extraction, bytecode reconstruction, native ELF analysis, and AI-assisted code explanation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "origin": [
+      "https://REPLACE_WITH_YOUR_CLOUD_RUN_URL"
+    ],
+    "method": [
+      "GET",
+      "HEAD",
+      "PUT",
+      "POST",
+      "DELETE",
+      "OPTIONS"
+    ],
+    "responseHeader": [
+      "Content-Type",
+      "Content-Length",
+      "Content-Range",
+      "Range",
+      "Location",
+      "ETag",
+      "X-Goog-Upload-URL",
+      "X-Goog-Upload-Status",
+      "X-Goog-Upload-Size-Received",
+      "X-Goog-Upload-Chunk-Granularity",
+      "X-Upload-Content-Type",
+      "X-Upload-Content-Length",
+      "X-GUploader-UploadID"
+    ],
+    "maxAgeSeconds": 3600
+  }
+]

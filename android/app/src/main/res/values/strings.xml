@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReCode AI</string>
+    <string name="loading_title">Connecting to ReCode AI…</string>
+    <string name="setup_description">Enter the URL of your ReCode AI backend server (Cloud Run HTTPS deployment or local development server).</string>
+    <string name="hint_backend_url">Backend URL (https://…)</string>
+    <string name="setup_local_note">Release builds require https://. Debug builds also allow local http:// (e.g. emulator host 10.0.2.2:3000 or LAN IP).</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_change_server">Server URL</string>
+    <string name="action_save_and_connect">Save &amp; Connect</string>
+    <string name="action_clear">Clear</string>
+    <string name="dialog_server_title">Backend Server URL</string>
+    <string name="error_offline_title">No Network Connection</string>
+    <string name="error_offline_detail">This device appears to be offline. Reconnect to Wi-Fi or mobile data and tap Retry.</string>
+    <string name="error_storage_permission_denied">Storage permission is required on Android 8–9 to save exports to Downloads.</string>
+</resources>

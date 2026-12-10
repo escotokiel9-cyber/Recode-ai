@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ReCodeAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/recode_accent</item>
+        <item name="colorPrimaryVariant">@color/recode_accent</item>
+        <item name="colorOnPrimary">@color/recode_text_primary</item>
+        <item name="android:windowBackground">@color/recode_bg</item>
+        <item name="android:statusBarColor">@color/recode_bg</item>
+        <item name="android:navigationBarColor">@color/recode_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="ThemeOverlay.ReCodeAI.Dialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="android:background">@color/recode_surface</item>
+        <item name="android:textColorPrimary">@color/recode_text_primary</item>
+        <item name="android:textColorSecondary">@color/recode_text_secondary</item>
+    </style>
+</resources>

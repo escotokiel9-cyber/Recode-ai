@@ -1,0 +1,24 @@
+{
+  "lifecycle": {
+    "rule": [
+      {
+        "action": { "type": "AbortIncompleteMultipartUpload" },
+        "condition": { "age": 2 }
+      },
+      {
+        "action": { "type": "Delete" },
+        "condition": {
+          "age": 2,
+          "matchesPrefix": ["recode-ai/uploads/"]
+        }
+      },
+      {
+        "action": { "type": "Delete" },
+        "condition": {
+          "age": 1,
+          "matchesPrefix": ["recode-ai/tmp/"]
+        }
+      }
+    ]
+  }
+}

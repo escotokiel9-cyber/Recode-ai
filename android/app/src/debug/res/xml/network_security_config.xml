@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Debug builds only: permit cleartext traffic for LAN dev hosts (192.168.*, 10.*, 172.16-31.*,
+         localhost, emulator) validated by ServerConfigStore, while keeping release HTTPS-only. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
